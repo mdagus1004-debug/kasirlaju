@@ -1,3 +1,4 @@
+// bos.js V9.7 - FIX gantiTabBos Pengaturan
 const CFG=window.WARUNG_CONFIG;
 const {Client,TablesDB,ID,Query}=Appwrite;
 const client=new Client().setEndpoint(CFG.APPWRITE_ENDPOINT).setProject(CFG.APPWRITE_PROJECT);
